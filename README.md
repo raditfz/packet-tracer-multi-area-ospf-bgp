@@ -34,17 +34,6 @@ Dokumentasi rancangan dan simulasi jaringan enterprise menggunakan Cisco Packet 
    - Routing internal ISP menggunakan OSPF Area 0.
    - Pertukaran rute antar-AS (Autonomous System) ISP menggunakan BGP Peering.
 
-3. **Router Pusat (R-Gugle)**
+3. **Router Pusat**
    - **OSPF Area 0** menghubungkan ke ISP.
    - **OSPF Area 1** menghubungkan ke segmen Server Pusat dan DNS Server.
-
----
-
-## 🧪 Pengujian & Verifikasi
-
-Beberapa langkah verifikasi yang dapat dilakukan dalam Packet Tracer:
-
-1. **Verifikasi OSPF Adjacency:**
-   ```bash
-   Router# show ip ospf neighbor
-   Router# show ip route ospf
